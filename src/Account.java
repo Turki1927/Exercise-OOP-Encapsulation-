@@ -6,10 +6,7 @@ public class Account {
     private int balance ;
 
 
-//    public Account() {
-//
-//
-//    }
+
 
     public Account(String id, String name) {
         this.id = id;
@@ -74,12 +71,7 @@ return name;
         return balance;
     }
 
-//    public  int  tranferTo (Account account1,Account account2 , int amount){
-//     int accDip= account1.getBalance()-amount;
-//     account1.debit(accDip);
-//        account2.credit(amount);
-//return accDip;
-//    }
+
 
 
     public  int transfeTo (Account another , int amount){
@@ -100,6 +92,7 @@ public String toString(){
 
         return "Account id=" + id + ", name=" + name + ", balance=" + balance;
 }
+
 
 
 
